@@ -1,25 +1,71 @@
+"use client";
+
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { supabase } from "@/lib/supabase";
+
 export default function LoginPage() {
-    return (
-      <main className="flex min-h-screen items-center justify-center">
-        <div className="w-full max-w-md rounded-lg border p-6 shadow">
-          <h1 className="mb-6 text-2xl font-bold">Login to ToonFlow AI</h1>
-  
-          <input
+  const router = useRouter();
+
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [loading, setLoading] = useState(false);
+
+  async function login() {
+    setLoading(true);
+
+    const { error } = await supabase.auth.signInWithPassword({
+      email,
+      password,
+    });
+
+    setLoading(false);
+
+    if (error) {
+      alert(error.message);
+      return;
+    }
+
+    router.push("/dashboard");
+  }
+
+  return (
+    <main className="flex min-h-screen items-center justify-center bg-slate-950 px-6">
+      <div className="w-full max-w-md rounded-2xl border border-slate-800 bg-slate-900 p-8">
+        <h1 className="mb-2 text-3xl font-bold text-white">
+          Welcome Back
+        </h1>
+
+        <p className="mb-8 text-slate-400">
+          Sign in to ToonFlow AI
+        </p>
+
+        <div className="space-y-4">
+          <Input
             type="email"
             placeholder="Email"
-            className="mb-4 w-full rounded border p-3"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
           />
-  
-          <input
+
+          <Input
             type="password"
             placeholder="Password"
-            className="mb-4 w-full rounded border p-3"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
           />
-  
-          <button className="w-full rounded bg-blue-600 p-3 text-white">
-            Login
-          </button>
+
+          <Button
+            className="w-full"
+            onClick={login}
+            disabled={loading}
+          >
+            {loading ? "Signing In..." : "Sign In"}
+          </Button>
         </div>
-      </main>
-    );
-  }
+      </div>
+    </main>
+  );
+}

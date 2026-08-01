@@ -42,8 +42,8 @@ export function TopBar({ onMenuClick }: TopBarProps) {
             JD
           </div>
           <div className="hidden md:block">
-            <p className="text-sm font-medium text-white">Jane Doe</p>
-            <p className="text-xs text-white/50">Creator Plan</p>
+            <p className="text-sm font-medium text-white">officialtoonflow</p>
+            <p className="text-xs text-white/50">Free Plan</p>
           </div>
         </div>
       </div>
