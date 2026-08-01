@@ -1,0 +1,195 @@
+ToonFlow AI - MVP (Version 1.0)
+Document Version
+
+1.0
+
+Status
+
+Approved
+
+Objective
+
+Build the world's easiest AI platform to convert videos into cartoons.
+
+The first version should allow anyone to upload a video, select a cartoon style, generate a cartoon version, and download it.
+
+Product Goal
+
+A user should be able to complete the entire process in 4 simple steps.
+
+Upload Video
+
+↓
+
+Choose Style
+
+↓
+
+Generate
+
+↓
+
+Download
+Target Users
+
+Primary Users
+
+YouTubers
+TikTok Creators
+Instagram Creators
+Facebook Creators
+
+Secondary Users
+
+Teachers
+Businesses
+Parents
+Marketing Agencies
+MVP Features
+1. Landing Page
+
+Purpose
+
+Introduce ToonFlow AI.
+
+Main CTA
+
+Start Creating
+
+2. Authentication
+Sign Up
+Login
+Forgot Password
+3. Dashboard
+
+Dashboard contains
+
+Projects
+Create New Project
+Recent Projects
+Account Settings
+4. Upload Video
+
+Supported Formats
+
+MP4
+MOV
+
+Maximum Duration
+
+10 Minutes
+
+Maximum Size
+
+500 MB
+
+5. Cartoon Styles
+
+Available Styles
+
+Anime
+Cartoon
+Comic
+Chibi
+
+More styles will be added later.
+
+6. Generate
+
+One-click generation.
+
+The user only presses:
+
+Generate Cartoon
+
+7. Processing
+
+Display live progress.
+
+Example
+
+Uploading...
+
+████████░░░
+
+Analyzing Video...
+
+Creating Cartoon...
+
+Finalizing...
+
+Preparing Download...
+8. Download
+
+Download as
+
+MP4
+1080P
+User Journey
+Landing Page
+
+↓
+
+Create Account
+
+↓
+
+Dashboard
+
+↓
+
+New Project
+
+↓
+
+Upload Video
+
+↓
+
+Choose Style
+
+↓
+
+Generate
+
+↓
+
+Processing
+
+↓
+
+Download
+Version 1 Limitations
+
+Version 1 will NOT include
+
+Character Library
+AI Voice
+Lip Sync
+Background Editing
+Team Workspace
+API
+Mobile App
+
+These features belong to future versions.
+
+Success Criteria
+
+Version 1 is considered successful when users can
+
+Upload a video
+Choose a style
+Generate a cartoon
+Download the result
+
+without technical knowledge.
+
+Core Principle
+
+Every feature must make cartoon creation easier.
+
+If a feature does not improve simplicity, it should not be included in Version 1.
+
+Company Motto
+
+Convert Videos into Cartoons.

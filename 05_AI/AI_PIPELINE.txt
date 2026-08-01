@@ -1,0 +1,55 @@
+TOONFLOW AI PIPELINE
+
+UPLOAD
+
+↓
+
+Video Analysis
+
+↓
+
+Scene Detection
+
+↓
+
+Face Detection
+
+↓
+
+Body Tracking
+
+↓
+
+Motion Tracking
+
+↓
+
+Character Replacement
+
+↓
+
+Background Replacement
+
+↓
+
+Style Transfer
+
+↓
+
+Lighting Matching
+
+↓
+
+Shadow Matching
+
+↓
+
+Frame Rendering
+
+↓
+
+Video Encoding
+
+↓
+
+Download

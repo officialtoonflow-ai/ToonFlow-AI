@@ -1,0 +1,206 @@
+=========================================================
+ToonFlow AI
+Processing Screen Design Document
+Version: 1.0
+Status: Approved
+=========================================================
+
+PURPOSE
+
+The Processing Screen keeps users informed while AI converts their video into a cartoon.
+
+Instead of a boring loading screen, ToonFlow AI should clearly show progress and reassure users that everything is working.
+
+=========================================================
+PAGE HEADER
+=========================================================
+
+Headline
+
+Creating Your Cartoon...
+
+Sub Heading
+
+Our AI is transforming your video.
+
+This may take a few minutes depending on the video length.
+
+=========================================================
+PROGRESS BAR
+=========================================================
+
+Display a large animated progress bar.
+
+Example
+
+████████░░░░ 68%
+
+=========================================================
+PROCESS STEPS
+=========================================================
+
+Display completed and current tasks.
+
+✓ Upload Complete
+
+✓ Video Analysis Complete
+
+✓ Scene Detection Complete
+
+⏳ Cartoon Generation
+
+⬜ Final Rendering
+
+⬜ Preparing Download
+
+=========================================================
+CURRENT STATUS
+=========================================================
+
+Display messages such as:
+
+Analyzing your video...
+
+Detecting scenes...
+
+Applying cartoon style...
+
+Rendering final animation...
+
+Preparing download...
+
+=========================================================
+ESTIMATED TIME
+=========================================================
+
+Estimated Time Remaining
+
+2 minutes 15 seconds
+
+Automatically update when possible.
+
+=========================================================
+VIDEO INFORMATION
+=========================================================
+
+Display
+
+Project Name
+
+Selected Style
+
+Video Duration
+
+Resolution
+
+=========================================================
+BACKGROUND ANIMATION
+=========================================================
+
+Use a subtle animated illustration.
+
+Avoid distracting effects.
+
+The user should feel that work is happening.
+
+=========================================================
+TIPS SECTION
+=========================================================
+
+While waiting, display useful tips.
+
+Examples
+
+Tip 1
+
+Higher quality videos produce better cartoons.
+
+Tip 2
+
+Keep videos well-lit for the best results.
+
+Tip 3
+
+More styles will be added in future updates.
+
+=========================================================
+ERROR HANDLING
+=========================================================
+
+If processing fails, display
+
+Something went wrong.
+
+Please try again.
+
+Retry Button
+
+Return to Dashboard
+
+=========================================================
+SUCCESS
+=========================================================
+
+When complete
+
+Show
+
+✓ Cartoon Created Successfully
+
+Automatically display
+
+Download Button
+
+Preview Button
+
+Create Another Project Button
+
+=========================================================
+DESIGN GUIDELINES
+=========================================================
+
+Minimal
+
+Modern
+
+Friendly
+
+Animated Progress
+
+Rounded Cards
+
+Soft Shadows
+
+=========================================================
+COLORS
+=========================================================
+
+Primary
+
+#2563EB
+
+Secondary
+
+#7C3AED
+
+Accent
+
+#06B6D4
+
+=========================================================
+TYPOGRAPHY
+=========================================================
+
+Poppins
+
+=========================================================
+USER EXPERIENCE GOAL
+=========================================================
+
+The waiting experience should feel informative and reassuring.
+
+Users should never wonder whether the system is still working.
+
+=========================================================
+END OF DOCUMENT
+=========================================================

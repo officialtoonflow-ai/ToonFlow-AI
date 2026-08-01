@@ -1,0 +1,139 @@
+====================================================
+
+TOONFLOW AI DATABASE
+
+====================================================
+
+TABLE: USERS
+
+User ID
+
+Name
+
+Email
+
+Avatar
+
+Plan
+
+Credits
+
+Created Date
+
+Last Login
+
+----------------------------------------------------
+
+TABLE: PROJECTS
+
+Project ID
+
+User ID
+
+Project Name
+
+Status
+
+Created Date
+
+Finished Date
+
+----------------------------------------------------
+
+TABLE: VIDEOS
+
+Video ID
+
+Project ID
+
+Original Video
+
+Video Length
+
+Resolution
+
+FPS
+
+File Size
+
+----------------------------------------------------
+
+TABLE: CHARACTERS
+
+Character ID
+
+User ID
+
+Character Name
+
+Reference Images
+
+Description
+
+Style
+
+Created Date
+
+----------------------------------------------------
+
+TABLE: BACKGROUNDS
+
+Background ID
+
+User ID
+
+Background Name
+
+Background Image
+
+Category
+
+Created Date
+
+----------------------------------------------------
+
+TABLE: STYLES
+
+Style ID
+
+Style Name
+
+Preview Image
+
+Description
+
+Premium
+
+----------------------------------------------------
+
+TABLE: AI JOBS
+
+Job ID
+
+Project ID
+
+Current Step
+
+Progress
+
+AI Provider
+
+Started
+
+Completed
+
+----------------------------------------------------
+
+TABLE: EXPORTS
+
+Export ID
+
+Project ID
+
+Resolution
+
+Download Link
+
+Created Date
+
+====================================================

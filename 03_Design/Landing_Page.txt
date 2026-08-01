@@ -1,0 +1,464 @@
+=========================================================
+ToonFlow AI
+Landing Page Design Document
+Version: 1.0
+Status: Approved
+=========================================================
+
+PRODUCT NAME
+
+ToonFlow AI
+
+TAGLINE
+
+Convert Videos into Cartoons.
+
+MAIN HEADLINE
+
+Turn Any Video Into a Beautiful Cartoon in Minutes.
+
+SUB HEADING
+
+Upload your video, choose your favorite cartoon style, and let AI transform it into a professional cartoon video.
+
+No animation skills.
+
+No complicated software.
+
+No video editing experience required.
+
+=========================================================
+NAVIGATION BAR
+=========================================================
+
+Logo (ToonFlow AI)
+
+Menu
+
+• Features
+
+• Pricing
+
+• Showcase
+
+• FAQ
+
+Right Side Buttons
+
+Login
+
+Start Creating
+
+Navigation should remain fixed while scrolling.
+
+=========================================================
+HERO SECTION
+=========================================================
+
+Headline
+
+Turn Any Video Into a Beautiful Cartoon in Minutes.
+
+Description
+
+ToonFlow AI uses Artificial Intelligence to transform ordinary videos into amazing cartoon animations while preserving motion, expressions and storytelling.
+
+Primary Button
+
+Start Creating
+
+Secondary Button
+
+Watch Demo
+
+Hero Illustration
+
+Instead of a static image, display an animation showing:
+
+Original Video
+
+↓
+
+AI Processing
+
+↓
+
+Cartoon Video
+
+The animation should continuously loop.
+
+=========================================================
+TRUST SECTION
+=========================================================
+
+Display
+
+★★★★★
+
+Trusted by Content Creators Worldwide
+
+(Logos will be added after launch.)
+
+=========================================================
+HOW IT WORKS
+=========================================================
+
+Step 1
+
+Upload Video
+
+Description
+
+Upload any MP4 or MOV video.
+
+--------------------------------------------
+
+Step 2
+
+Choose Style
+
+Description
+
+Select your favorite cartoon style.
+
+Available styles:
+
+Anime
+
+Cartoon
+
+Comic
+
+Chibi
+
+--------------------------------------------
+
+Step 3
+
+Generate
+
+Description
+
+AI converts your video into a cartoon.
+
+Download the final result.
+
+=========================================================
+FEATURES SECTION
+=========================================================
+
+Feature 1
+
+AI Cartoon Conversion
+
+Convert real videos into beautiful cartoons.
+
+--------------------------------------------
+
+Feature 2
+
+Multiple Cartoon Styles
+
+Anime
+
+Comic
+
+Cartoon
+
+Chibi
+
+--------------------------------------------
+
+Feature 3
+
+High Quality Export
+
+Export videos in Full HD.
+
+--------------------------------------------
+
+Feature 4
+
+Fast AI Processing
+
+Optimized cloud processing.
+
+--------------------------------------------
+
+Feature 5
+
+Easy To Use
+
+No editing experience required.
+
+--------------------------------------------
+
+Feature 6
+
+Secure Cloud Storage
+
+Projects remain available inside your account.
+
+=========================================================
+BEFORE & AFTER SECTION
+=========================================================
+
+Interactive comparison slider.
+
+Left Side
+
+Original Video
+
+Right Side
+
+Cartoon Video
+
+Users can drag the slider to compare both versions.
+
+=========================================================
+SHOWCASE SECTION
+=========================================================
+
+Display sample cartoon videos.
+
+Categories
+
+Anime
+
+Comic
+
+Cartoon
+
+Chibi
+
+Each sample should contain:
+
+Preview
+
+Style Name
+
+Generate This Style Button
+
+=========================================================
+PRICING SECTION
+=========================================================
+
+FREE PLAN
+
+720P Export
+
+Maximum 30 Seconds
+
+Watermark
+
+Basic Queue
+
+--------------------------------------------
+
+CREATOR PLAN
+
+1080P Export
+
+Maximum 10 Minutes
+
+No Watermark
+
+Priority Queue
+
+Commercial Use
+
+--------------------------------------------
+
+STUDIO PLAN
+
+Unlimited Duration
+
+4K Export
+
+Fastest Queue
+
+Team Workspace
+
+API Access (Future)
+
+=========================================================
+FAQ
+=========================================================
+
+Question
+
+What video formats are supported?
+
+Answer
+
+MP4 and MOV.
+
+--------------------------------------------
+
+Question
+
+How long does processing take?
+
+Answer
+
+Usually a few minutes depending on video length.
+
+--------------------------------------------
+
+Question
+
+Can I use my cartoon videos commercially?
+
+Answer
+
+Yes.
+
+Paid plans include commercial rights.
+
+--------------------------------------------
+
+Question
+
+Do I need animation experience?
+
+Answer
+
+No.
+
+ToonFlow AI is designed for beginners.
+
+=========================================================
+FINAL CALL TO ACTION
+=========================================================
+
+Headline
+
+Ready To Convert Your Video Into A Cartoon?
+
+Description
+
+Create your first cartoon video today.
+
+Primary Button
+
+Start Creating
+
+=========================================================
+FOOTER
+=========================================================
+
+Product
+
+Features
+
+Pricing
+
+Roadmap
+
+--------------------------------------------
+
+Company
+
+About
+
+Blog
+
+Contact
+
+--------------------------------------------
+
+Support
+
+Help Center
+
+FAQ
+
+Community
+
+--------------------------------------------
+
+Legal
+
+Privacy Policy
+
+Terms of Service
+
+Cookie Policy
+
+=========================================================
+DESIGN GUIDELINES
+=========================================================
+
+Primary Color
+
+#2563EB
+
+Secondary Color
+
+#7C3AED
+
+Accent Color
+
+#06B6D4
+
+Background
+
+#FFFFFF
+
+Dark Background
+
+#0F172A
+
+Typography
+
+Poppins
+
+Buttons
+
+Rounded
+
+Large
+
+Modern
+
+Spacing
+
+Minimal
+
+Clean
+
+Professional
+
+Animations
+
+Smooth
+
+Simple
+
+Fast
+
+=========================================================
+USER GOAL
+=========================================================
+
+Every visitor should understand the product within five seconds.
+
+The landing page should immediately communicate:
+
+Upload Video
+
+↓
+
+Choose Style
+
+↓
+
+Generate Cartoon
+
+↓
+
+Download
+
+=========================================================
+END OF DOCUMENT
+=========================================================

@@ -1,0 +1,101 @@
+====================================================
+
+TOONFLOW AI WORKFLOW
+
+====================================================
+
+STEP 1
+
+User uploads video.
+
+↓
+
+STEP 2
+
+AI analyzes:
+
+Video length
+
+Resolution
+
+FPS
+
+People detected
+
+Scenes detected
+
+Camera movement
+
+↓
+
+STEP 3
+
+User chooses:
+
+Cartoon Style
+
+↓
+
+STEP 4
+
+User chooses:
+
+Characters
+
+↓
+
+STEP 5
+
+User chooses:
+
+Background
+
+Keep Original
+
+OR
+
+Replace Background
+
+↓
+
+STEP 6
+
+AI prepares assets.
+
+↓
+
+STEP 7
+
+AI renders preview.
+
+↓
+
+STEP 8
+
+User approves preview.
+
+↓
+
+STEP 9
+
+AI renders final video.
+
+↓
+
+STEP 10
+
+Quality check.
+
+↓
+
+STEP 11
+
+Video exported.
+
+↓
+
+STEP 12
+
+Download.
+
+====================================================

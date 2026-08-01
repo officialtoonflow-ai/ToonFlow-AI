@@ -1,0 +1,246 @@
+=========================================================
+ToonFlow AI
+Style Selection Design Document
+Version: 1.0
+Status: Approved
+=========================================================
+
+PURPOSE
+
+The Style Selection page allows users to choose how their video will look after AI processing.
+
+The interface must be visual, simple and exciting.
+
+Users should immediately understand the difference between each style.
+
+=========================================================
+PAGE HEADER
+=========================================================
+
+Headline
+
+Choose Your Cartoon Style
+
+Sub Heading
+
+Select the animation style you want ToonFlow AI to use for your video.
+
+=========================================================
+PROGRESS BAR
+=========================================================
+
+Step 1
+
+Upload Video ✓
+
+↓
+
+Step 2
+
+Choose Style (Current)
+
+↓
+
+Step 3
+
+Generate
+
+↓
+
+Step 4
+
+Download
+
+=========================================================
+STYLE GRID
+=========================================================
+
+Display styles as large visual cards.
+
+Each card contains
+
+Preview Image
+
+Style Name
+
+Short Description
+
+Estimated Processing Time
+
+=========================================================
+AVAILABLE STYLES
+=========================================================
+
+Anime
+
+Modern Japanese-inspired animation.
+
+--------------------------------
+
+Classic Cartoon
+
+Bright colorful cartoon look.
+
+--------------------------------
+
+Comic
+
+Bold outlines and comic-book appearance.
+
+--------------------------------
+
+Chibi
+
+Cute mini-character style.
+
+=========================================================
+STYLE PREVIEW
+=========================================================
+
+When a user clicks a style:
+
+Display
+
+Large Preview
+
+Sample Before & After
+
+Estimated Result Quality
+
+=========================================================
+STYLE INFORMATION
+=========================================================
+
+Display
+
+Best For
+
+Content Creators
+
+Gaming
+
+Comedy
+
+Education
+
+Storytelling
+
+=========================================================
+RECOMMENDED BADGE
+=========================================================
+
+The most popular style should display
+
+⭐ Recommended
+
+=========================================================
+BUTTONS
+=========================================================
+
+Primary
+
+Generate Cartoon
+
+Secondary
+
+Back
+
+=========================================================
+USER EXPERIENCE
+=========================================================
+
+Only one style can be selected.
+
+Selected card should display
+
+Blue Border
+
+Checkmark Icon
+
+Soft Animation
+
+=========================================================
+FUTURE STYLES
+=========================================================
+
+Coming Soon
+
+Clay
+
+3D
+
+Sketch
+
+Watercolor
+
+Pixel Art
+
+Manga
+
+=========================================================
+DESIGN GUIDELINES
+=========================================================
+
+Large Cards
+
+Rounded Corners
+
+Hover Animation
+
+Soft Shadows
+
+Large Images
+
+Minimal Text
+
+=========================================================
+COLORS
+=========================================================
+
+Primary
+
+#2563EB
+
+Secondary
+
+#7C3AED
+
+Accent
+
+#06B6D4
+
+=========================================================
+TYPOGRAPHY
+=========================================================
+
+Poppins
+
+Bold Titles
+
+Medium Body Text
+
+=========================================================
+RESPONSIVE DESIGN
+=========================================================
+
+Desktop
+
+4 Cards Per Row
+
+Tablet
+
+2 Cards Per Row
+
+Mobile
+
+1 Card Per Row
+
+=========================================================
+USER GOAL
+=========================================================
+
+The user should confidently choose a style in less than 20 seconds.
+
+=========================================================
+END OF DOCUMENT
+=========================================================

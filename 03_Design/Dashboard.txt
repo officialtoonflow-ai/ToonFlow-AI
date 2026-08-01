@@ -1,0 +1,324 @@
+=========================================================
+ToonFlow AI
+Dashboard Design Document
+Version: 1.0
+Status: Approved
+=========================================================
+
+PURPOSE
+
+The Dashboard is the user's main workspace.
+
+After logging in, users should immediately see their projects and be able to create a new cartoon project within seconds.
+
+The dashboard must feel clean, modern and easy to use.
+
+=========================================================
+PAGE LAYOUT
+=========================================================
+
+Top Navigation Bar
+
+Left Side
+
+ToonFlow AI Logo
+
+Right Side
+
+Notifications
+
+Profile Picture
+
+Account Menu
+
+=========================================================
+LEFT SIDEBAR
+=========================================================
+
+Menu Items
+
+Dashboard
+
+Projects
+
+Characters (Coming Soon)
+
+Templates (Coming Soon)
+
+Billing
+
+Settings
+
+Logout
+
+=========================================================
+MAIN HEADER
+=========================================================
+
+Headline
+
+Welcome back!
+
+Sub Heading
+
+Continue working on your cartoon projects or create a new one.
+
+Primary Button
+
++ New Project
+
+=========================================================
+STATISTICS CARDS
+=========================================================
+
+Card 1
+
+Projects Created
+
+Card 2
+
+Videos Generated
+
+Card 3
+
+Storage Used
+
+Card 4
+
+Current Plan
+
+=========================================================
+RECENT PROJECTS
+=========================================================
+
+Display projects as modern cards.
+
+Each card should contain:
+
+Project Thumbnail
+
+Project Name
+
+Date Created
+
+Cartoon Style
+
+Current Status
+
+Open Project Button
+
+Delete Button
+
+=========================================================
+PROJECT STATUS
+=========================================================
+
+Possible Status
+
+Draft
+
+Uploading
+
+Processing
+
+Completed
+
+Failed
+
+=========================================================
+EMPTY STATE
+=========================================================
+
+If the user has no projects, display:
+
+Illustration
+
+Headline
+
+Create Your First Cartoon
+
+Description
+
+Upload your first video and let ToonFlow AI transform it into a beautiful cartoon.
+
+Button
+
+Create Project
+
+=========================================================
+CREATE PROJECT BUTTON
+=========================================================
+
+Clicking New Project opens:
+
+Step 1
+
+Project Name
+
+Step 2
+
+Upload Video
+
+Step 3
+
+Choose Style
+
+Step 4
+
+Generate
+
+=========================================================
+SEARCH
+=========================================================
+
+Users can search projects by
+
+Project Name
+
+Creation Date
+
+Status
+
+=========================================================
+FILTERS
+=========================================================
+
+All Projects
+
+Completed
+
+Processing
+
+Draft
+
+Failed
+
+=========================================================
+ACCOUNT PANEL
+=========================================================
+
+Profile Photo
+
+User Name
+
+Email
+
+Current Plan
+
+Manage Subscription
+
+Settings
+
+Logout
+
+=========================================================
+NOTIFICATIONS
+=========================================================
+
+Examples
+
+Video Completed
+
+Processing Started
+
+Upload Failed
+
+Subscription Updated
+
+=========================================================
+QUICK ACTIONS
+=========================================================
+
+Create New Project
+
+Upload Video
+
+View Billing
+
+Account Settings
+
+=========================================================
+DESIGN GUIDELINES
+=========================================================
+
+Dashboard Style
+
+Minimal
+
+Modern
+
+Clean
+
+Large White Space
+
+Rounded Cards
+
+Soft Shadows
+
+Large Buttons
+
+Smooth Animations
+
+=========================================================
+COLORS
+=========================================================
+
+Primary
+
+#2563EB
+
+Secondary
+
+#7C3AED
+
+Accent
+
+#06B6D4
+
+Background
+
+#F8FAFC
+
+Cards
+
+White
+
+=========================================================
+TYPOGRAPHY
+=========================================================
+
+Poppins
+
+Bold Headlines
+
+Medium Body Text
+
+=========================================================
+RESPONSIVE DESIGN
+=========================================================
+
+Desktop
+
+Sidebar Visible
+
+Tablet
+
+Collapsed Sidebar
+
+Mobile
+
+Bottom Navigation
+
+=========================================================
+USER EXPERIENCE GOAL
+=========================================================
+
+A new user should be able to create a project in less than 30 seconds.
+
+The dashboard should never feel complicated.
+
+Every important action should be reachable within one click.
+
+=========================================================
+END OF DOCUMENT
+=========================================================

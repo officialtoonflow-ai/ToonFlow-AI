@@ -1,0 +1,148 @@
+====================================================
+TOONFLOW AI ENGINE
+Version: 1.0
+====================================================
+
+MISSION
+
+Transform any real-world video into a high-quality cartoon video while preserving motion, expressions, timing and camera movement.
+
+----------------------------------------------------
+
+INPUTS
+
+1. Original Video
+
+Supported:
+MP4
+MOV
+AVI
+WEBM
+
+Maximum:
+10 minutes
+
+Maximum Size:
+2GB
+
+----------------------------------------------------
+
+CHARACTERS
+
+Users can:
+
+Upload custom characters
+
+OR
+
+Select saved characters
+
+Each character contains:
+
+Name
+
+Reference Images
+
+Style
+
+Gender
+
+Age
+
+Description
+
+Voice (Future)
+
+----------------------------------------------------
+
+BACKGROUNDS
+
+Users may:
+
+Keep Original Background
+
+OR
+
+Replace Background
+
+Examples:
+
+Beach
+
+Forest
+
+Japan
+
+Space
+
+Castle
+
+City
+
+Custom Upload
+
+----------------------------------------------------
+
+STYLES
+
+Anime
+
+Disney
+
+Pixar
+
+Comic
+
+3D Cartoon
+
+Ghibli
+
+South Park
+
+Custom Style
+
+----------------------------------------------------
+
+OUTPUT
+
+4K Ready
+
+1080p
+
+720p
+
+Original FPS
+
+Original Audio
+
+Lip Sync
+
+Camera Motion
+
+Natural Shadows
+
+Natural Lighting
+
+----------------------------------------------------
+
+FUTURE FEATURES
+
+Character Library
+
+Background Library
+
+Voice Replacement
+
+Face Consistency
+
+Scene Editing
+
+Object Replacement
+
+Multi Character Tracking
+
+Automatic Upscaling
+
+----------------------------------------------------
+
+END

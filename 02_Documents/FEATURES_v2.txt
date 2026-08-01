@@ -1,0 +1,47 @@
+TOONFLOW AI FEATURES
+
+CORE
+
+✓ Upload Video
+
+✓ Cartoon Styles
+
+✓ Character Replacement
+
+✓ Background Replacement
+
+✓ Download
+
+---------------------------------
+
+ADVANCED
+
+✓ Character Library
+
+✓ Background Library
+
+✓ AI Progress
+
+✓ Project History
+
+✓ Batch Processing
+
+✓ Team Workspace
+
+---------------------------------
+
+FUTURE
+
+✓ AI Voice
+
+✓ Lip Sync
+
+✓ Scene Editing
+
+✓ Object Replacement
+
+✓ API Access
+
+✓ Mobile App
+
+✓ Plugin Marketplace

@@ -1,0 +1,338 @@
+=========================================================
+ToonFlow AI
+Upload Page Design Document
+Version: 1.0
+Status: Approved
+=========================================================
+
+PURPOSE
+
+The Upload Page is where users begin creating a cartoon.
+
+The page should be extremely simple.
+
+Users should never feel confused.
+
+The goal is to upload a video and prepare it for AI processing.
+
+=========================================================
+PAGE HEADER
+=========================================================
+
+Headline
+
+Create New Cartoon
+
+Sub Heading
+
+Upload your video and let AI transform it into a beautiful cartoon.
+
+=========================================================
+STEP INDICATOR
+=========================================================
+
+Display progress at the top.
+
+Step 1
+
+Upload Video
+
+↓
+
+Step 2
+
+Choose Style
+
+↓
+
+Step 3
+
+Generate
+
+↓
+
+Step 4
+
+Download
+
+The current step should always be highlighted.
+
+=========================================================
+UPLOAD AREA
+=========================================================
+
+Large Drag & Drop Area
+
+Display icon
+
+Upload Cloud Icon
+
+Text
+
+Drag & Drop Your Video Here
+
+or
+
+Click To Browse
+
+Supported Formats
+
+MP4
+
+MOV
+
+Maximum File Size
+
+500 MB
+
+Maximum Duration
+
+10 Minutes
+
+=========================================================
+VIDEO PREVIEW
+=========================================================
+
+After upload display:
+
+Video Thumbnail
+
+Video Name
+
+Duration
+
+Resolution
+
+File Size
+
+Replace Video Button
+
+Remove Video Button
+
+=========================================================
+VIDEO VALIDATION
+=========================================================
+
+Before continuing check:
+
+Supported Format
+
+Maximum File Size
+
+Maximum Duration
+
+If any validation fails display a friendly error message.
+
+=========================================================
+STYLE SELECTION
+=========================================================
+
+Display styles as large cards.
+
+Available Styles
+
+Anime
+
+Cartoon
+
+Comic
+
+Chibi
+
+Each card contains
+
+Preview Image
+
+Style Name
+
+Short Description
+
+Selected Card should display a blue border.
+
+Only one style may be selected.
+
+=========================================================
+PROJECT DETAILS
+=========================================================
+
+Project Name
+
+Optional Description
+
+Auto Save
+
+=========================================================
+ADVANCED OPTIONS
+=========================================================
+
+Version 1
+
+Default Settings Only
+
+Future Versions
+
+Resolution
+
+Frame Rate
+
+Creativity Level
+
+Animation Strength
+
+=========================================================
+PRIMARY BUTTON
+=========================================================
+
+Generate Cartoon
+
+The button remains disabled until
+
+Video Uploaded
+
+Style Selected
+
+=========================================================
+SECONDARY BUTTON
+=========================================================
+
+Cancel
+
+Returns user to Dashboard.
+
+=========================================================
+HELP SECTION
+=========================================================
+
+Need Help?
+
+Supported Formats
+
+Video Requirements
+
+Frequently Asked Questions
+
+=========================================================
+UPLOAD TIPS
+=========================================================
+
+For best results:
+
+Use high-quality videos.
+
+Good lighting improves cartoon quality.
+
+Avoid extremely blurry videos.
+
+Maximum recommended duration is 10 minutes.
+
+=========================================================
+ERROR STATES
+=========================================================
+
+Examples
+
+Upload Failed
+
+Unsupported File
+
+Video Too Large
+
+Network Error
+
+Each error must explain the problem and suggest a solution.
+
+=========================================================
+SUCCESS STATE
+=========================================================
+
+After upload display
+
+Video uploaded successfully.
+
+Ready to generate your cartoon.
+
+=========================================================
+DESIGN GUIDELINES
+=========================================================
+
+Minimal Design
+
+Large White Space
+
+Rounded Upload Area
+
+Blue Primary Button
+
+Modern Cards
+
+Soft Shadows
+
+Large Icons
+
+=========================================================
+COLORS
+=========================================================
+
+Primary
+
+#2563EB
+
+Secondary
+
+#7C3AED
+
+Accent
+
+#06B6D4
+
+Background
+
+#FFFFFF
+
+=========================================================
+TYPOGRAPHY
+=========================================================
+
+Poppins
+
+Large Headings
+
+Readable Body Text
+
+=========================================================
+RESPONSIVE DESIGN
+=========================================================
+
+Desktop
+
+Two Column Layout
+
+Left
+
+Upload Area
+
+Right
+
+Style Selection
+
+Tablet
+
+Single Column
+
+Mobile
+
+Stacked Layout
+
+Large Touch Buttons
+
+=========================================================
+USER EXPERIENCE GOAL
+=========================================================
+
+A first-time user should be able to upload a video and choose a style in less than one minute.
+
+The page should feel welcoming, simple and professional.
+
+=========================================================
+END OF DOCUMENT
+=========================================================

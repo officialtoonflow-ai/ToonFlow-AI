@@ -1,0 +1,114 @@
+A brand is more than a logo. It's how people feel when they use your product.
+
+1. Brand Name
+
+✅ ToonFlow AI
+
+2. Tagline
+
+Our official tagline:
+
+Turn Any Video Into a Cartoon.
+
+Simple. Clear. Memorable.
+
+3. Brand Personality
+
+When people use ToonFlow AI, they should feel:
+
+🎨 Creative
+⚡ Fast
+😊 Fun
+🤖 Intelligent
+✨ Magical
+💼 Professional
+4. Brand Values
+
+Every feature we build must follow these principles:
+
+Simple – Anyone can use it.
+Fast – Minimize waiting.
+Consistent – Predictable results.
+Creative – Help users express ideas.
+Trustworthy – Respect user data and content.
+5. Colour Palette
+
+Our first version:
+
+Primary
+
+Electric Blue
+
+#2563EB
+
+Secondary
+
+Purple
+
+#7C3AED
+
+Accent
+
+Cyan
+
+#06B6D4
+
+Background
+
+Dark
+
+#0F172A
+
+Text
+
+White
+
+#FFFFFF
+
+This gives us a modern AI look.
+
+6. Typography
+
+Use:
+
+Poppins
+
+Why?
+
+Clean
+Friendly
+Easy to read
+Great for SaaS products
+7. Logo Idea
+
+I don't want a complicated logo.
+
+Imagine:
+
+▶️   ✨
+
+ToonFlow AI
+
+Or
+
+🎬 → 😊
+
+The feeling should be:
+
+"Press Play → Magic Happens."
+
+We can refine this later after testing different concepts.
+
+8. Our Golden Rule
+
+Whenever we ask:
+
+"Should we add this feature?"
+
+We first ask:
+
+"Does it make turning a video into a cartoon easier?"
+
+If the answer is no, it waits.
+
+This keeps the product focused.

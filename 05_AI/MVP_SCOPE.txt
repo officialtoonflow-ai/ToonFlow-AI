@@ -1,0 +1,47 @@
+TOONFLOW AI MVP
+
+VERSION 1.0
+
+Users can:
+
+Upload one video.
+
+Choose one cartoon style.
+
+Upload custom characters.
+
+Keep or replace background.
+
+Generate one cartoon video.
+
+Download result.
+
+------------------------------------------------
+
+NOT INCLUDED
+
+Voice cloning
+
+Lip sync editing
+
+Scene editing
+
+Object removal
+
+Multi-video batch processing
+
+API access
+
+Teams
+
+Marketplace
+
+------------------------------------------------
+
+Goal:
+
+Launch fast.
+
+Get real users.
+
+Improve from feedback.
